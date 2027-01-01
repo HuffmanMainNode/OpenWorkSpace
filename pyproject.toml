@@ -20,7 +20,7 @@ classifiers = [
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
 ]
-dependencies = ["jsonschema>=4.23,<5", "cryptography>=50.0.0,<51"]
+dependencies = ["jsonschema>=4.23,<5", "cryptography>=50.0.0,<52"]
 
 [project.optional-dependencies]
 dev = ["pytest>=9.0.3,<10", "ruff>=0.9,<1", "mypy>=2.4.1,<3"]
